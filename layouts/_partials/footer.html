@@ -2,6 +2,7 @@
 <footer class="footer">
     {{- /* shared-design: 머리글에서 뺀 메뉴(소개·문의·개인정보처리방침·태그 등) */}}
     <nav class="dz-footnav">{{ range site.Menus.main }}{{ if not (in (slice "search" "tools") .Identifier) }}<a href="{{ .URL | absLangURL }}">{{ .Name }}</a>{{ end }}{{ end }}</nav>
+    <div class="dz-biz" style="font-size:12.5px;opacity:.75;margin:0 0 8px;line-height:1.6;word-break:keep-all">임폴턴트 스튜디오(Importants Studio) · 대표 이재훈 · 사업자등록번호 789-07-03491 · contact@importants-studio.com</div>
     {{- if not site.Params.footer.hideCopyright }}
         {{- if site.Copyright }}
         <span>{{ site.Copyright | markdownify }}</span>
